@@ -164,7 +164,7 @@ section.view1 {
 
             .nav-box {
                 display: flex;
-                gap: 6rem;
+                gap: 4rem;
 
                 .nav-links {
                     cursor: pointer;
@@ -222,5 +222,42 @@ section.view1 {
                 }
             }
         }
+    }
+
+    section.view1{
+        .container{
+            img{
+                width: 60%;
+            }
+
+            .box{                
+                .text-box{
+                    width: 55%;
+                    h1{
+                        font-size: 3.7rem;
+                        line-height: 1;
+                    }
+                    h2{
+                        width: 75%;
+                        font-size: 1.25rem;
+                        line-height: 1.4;
+                        
+                    }
+                }
+
+                .btn-box{
+                    flex-direction: row;
+                    
+                    
+                    button{
+                        width: 15%;
+                        padding: 0.8rem 0.7rem;
+                        
+
+                    }
+                }
+            }
+        }
+
     }
 }

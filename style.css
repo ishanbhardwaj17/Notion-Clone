@@ -134,7 +134,7 @@ section.view1 .container .box .btn-box #request {
   }
   header .container .nav-box {
     display: flex;
-    gap: 6rem;
+    gap: 4rem;
   }
   header .container .nav-box .nav-links {
     cursor: pointer;
@@ -179,5 +179,27 @@ section.view1 .container .box .btn-box #request {
   }
   header .container .nav-box .nav-btn .menu-toggle {
     display: none;
+  }
+  section.view1 .container img {
+    width: 60%;
+  }
+  section.view1 .container .box .text-box {
+    width: 55%;
+  }
+  section.view1 .container .box .text-box h1 {
+    font-size: 3.7rem;
+    line-height: 1;
+  }
+  section.view1 .container .box .text-box h2 {
+    width: 75%;
+    font-size: 1.25rem;
+    line-height: 1.4;
+  }
+  section.view1 .container .box .btn-box {
+    flex-direction: row;
+  }
+  section.view1 .container .box .btn-box button {
+    width: 15%;
+    padding: 0.8rem 0.7rem;
   }
 }/*# sourceMappingURL=style.css.map */
