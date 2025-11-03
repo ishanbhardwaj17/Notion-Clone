@@ -61,6 +61,69 @@ header .container .nav-btn .menu-toggle i {
   font-weight: 100;
 }
 
+section.view1 .container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+  padding-top: 0.8rem;
+}
+section.view1 .container img {
+  width: 120%;
+}
+section.view1 .container .box {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+}
+section.view1 .container .box .text-box {
+  width: 65%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+section.view1 .container .box .text-box h1 {
+  font-size: 2.625rem;
+  font-family: boldd;
+  text-align: center;
+  margin-bottom: 1rem;
+}
+section.view1 .container .box .text-box h2 {
+  font-size: 1rem;
+  font-family: regular;
+  font-weight: 100;
+  text-align: center;
+  line-height: 1.5;
+}
+section.view1 .container .box .btn-box {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  gap: 0.6rem;
+}
+section.view1 .container .box .btn-box button {
+  width: 83%;
+  padding: 0.8rem 1.25rem;
+  font-size: 1rem;
+  font-family: med;
+  border-radius: 6px;
+  border: none;
+  font-weight: 200;
+}
+section.view1 .container .box .btn-box #get {
+  background-color: #0075de;
+  color: white;
+}
+section.view1 .container .box .btn-box #request {
+  color: #0075de;
+  background-color: #e6f3fe;
+}
+
 @media (min-width: 900px) {
   header .container {
     padding: 0.5rem 1.5rem;
