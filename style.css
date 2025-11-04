@@ -250,4 +250,52 @@ section.view2 .container .text-box .company img {
     width: 15%;
     padding: 0.8rem 0.7rem;
   }
+  section.view2 .container {
+    padding-top: 2rem;
+  }
+  section.view2 .container .video-box {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  section.view2 .container .video-box video {
+    width: 80%;
+    border-radius: 10px;
+    box-shadow: 0 8px 15px rgba(0, 0, 0, 0.2);
+  }
+  section.view2 .container .text-box {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: nowrap;
+    width: 100%;
+    padding: 1rem 8rem;
+    gap: 2rem;
+  }
+  section.view2 .container .text-box .title {
+    display: flex;
+    align-items: center;
+    flex: 1;
+    width: 100%;
+  }
+  section.view2 .container .text-box .title h1 {
+    font-size: 0.8rem;
+    font-family: semi;
+    font-weight: 100;
+  }
+  section.view2 .container .text-box .company {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    flex: 1;
+    gap: 3rem;
+    flex-wrap: nowrap;
+  }
+  section.view2 .container .text-box .company .nvidia {
+    display: block;
+  }
+  section.view2 .container .text-box .company img {
+    width: 19%;
+  }
 }/*# sourceMappingURL=style.css.map */
