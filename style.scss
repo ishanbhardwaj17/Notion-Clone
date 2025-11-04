@@ -37,6 +37,15 @@ header {
         justify-content: space-between;
         padding: 0.5rem;
 
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;        
+        background-color: white;        
+        z-index: 1000;
+        
+        // box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+
         .logo-img {
             img {
                 width: 70%;
@@ -84,9 +93,13 @@ section.view1 {
         align-items: center;
         gap: 1rem;
         padding-top: 0.8rem;
+        overflow-x: hidden;
+
+        padding-top: 5rem;
 
         img {
             width: 120%;
+            display: block;
         }
 
         .box {
@@ -104,10 +117,11 @@ section.view1 {
                 justify-content: center;
 
                 h1 {
-                    font-size: 2.625rem;
+                    // font-size: 2.625rem;
+                    font-size: 2.5rem;
                     font-family: boldd;
                     text-align: center;
-                    margin-bottom: 1rem;
+                    margin-bottom: 0.7rem;
                 }
 
                 h2 {
@@ -137,18 +151,66 @@ section.view1 {
                     font-weight: 200;
                 }
 
-                #get{
+                #get {
                     background-color: #0075de;
                     color: white;
                 }
 
-                #request{
+                #request {
                     color: #0075de;
                     background-color: #e6f3fe;
                 }
             }
         }
     }
+}
+
+section.view2 {
+    .container {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 1.5rem;
+        padding-top: 0.8rem;
+
+        .video-box {
+            display: none;
+        }
+
+        .text-box {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            gap: 0.3rem;
+            margin-top: 2.7rem;
+
+            .title {
+                font-size: 0.875rem;
+                font-family: regular;
+                color: #0000008A;
+            }
+
+            .company {
+                display: flex;
+                align-items: center;
+                justify-content: space-evenly;
+                gap: 1.5rem;
+                row-gap: 1rem;
+                flex-wrap: wrap;
+                padding: 0.7rem 2rem;
+
+                .nvidia {
+                    display: none;
+                }
+
+                img {
+                    width: 27%;
+                }
+            }
+        }
+    }
+
 }
 
 @media (min-width:900px) {
@@ -224,35 +286,37 @@ section.view1 {
         }
     }
 
-    section.view1{
-        .container{
-            img{
+    section.view1 {
+        .container {
+            img {
                 width: 60%;
             }
 
-            .box{                
-                .text-box{
+            .box {
+                .text-box {
                     width: 55%;
-                    h1{
+
+                    h1 {
                         font-size: 3.7rem;
                         line-height: 1;
                     }
-                    h2{
+
+                    h2 {
                         width: 75%;
                         font-size: 1.25rem;
                         line-height: 1.4;
-                        
+
                     }
                 }
 
-                .btn-box{
+                .btn-box {
                     flex-direction: row;
-                    
-                    
-                    button{
+
+
+                    button {
                         width: 15%;
                         padding: 0.8rem 0.7rem;
-                        
+
 
                     }
                 }

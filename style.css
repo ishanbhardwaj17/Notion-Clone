@@ -31,6 +31,12 @@ header .container {
   align-items: center;
   justify-content: space-between;
   padding: 0.5rem;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  background-color: white;
+  z-index: 1000;
 }
 header .container .logo-img img {
   width: 70%;
@@ -67,9 +73,12 @@ section.view1 .container {
   align-items: center;
   gap: 1rem;
   padding-top: 0.8rem;
+  overflow-x: hidden;
+  padding-top: 5rem;
 }
 section.view1 .container img {
   width: 120%;
+  display: block;
 }
 section.view1 .container .box {
   display: flex;
@@ -86,10 +95,10 @@ section.view1 .container .box .text-box {
   justify-content: center;
 }
 section.view1 .container .box .text-box h1 {
-  font-size: 2.625rem;
+  font-size: 2.5rem;
   font-family: boldd;
   text-align: center;
-  margin-bottom: 1rem;
+  margin-bottom: 0.7rem;
 }
 section.view1 .container .box .text-box h2 {
   font-size: 1rem;
@@ -122,6 +131,45 @@ section.view1 .container .box .btn-box #get {
 section.view1 .container .box .btn-box #request {
   color: #0075de;
   background-color: #e6f3fe;
+}
+
+section.view2 .container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.5rem;
+  padding-top: 0.8rem;
+}
+section.view2 .container .video-box {
+  display: none;
+}
+section.view2 .container .text-box {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.3rem;
+  margin-top: 2.7rem;
+}
+section.view2 .container .text-box .title {
+  font-size: 0.875rem;
+  font-family: regular;
+  color: rgba(0, 0, 0, 0.5411764706);
+}
+section.view2 .container .text-box .company {
+  display: flex;
+  align-items: center;
+  justify-content: space-evenly;
+  gap: 1.5rem;
+  row-gap: 1rem;
+  flex-wrap: wrap;
+  padding: 0.7rem 2rem;
+}
+section.view2 .container .text-box .company .nvidia {
+  display: none;
+}
+section.view2 .container .text-box .company img {
+  width: 27%;
 }
 
 @media (min-width: 900px) {
